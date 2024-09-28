@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+eggs/
+*.egg
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Project specific
+reports/*.json
+reports/*.txt
+reports/*.pdf
+*.db
+*.sqlite3
+
+# Logs
+logs/
+*.log
+
+# Distribution
+*.tar.gz
+*.whl
