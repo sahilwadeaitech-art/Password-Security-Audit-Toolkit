@@ -6,7 +6,7 @@ Author: Sahil Wade
 """
 
 import customtkinter as ctk
-from app.theme import COLORS, FONTS, get_rating_color
+from app.theme import COLORS, FONTS, DIMENSIONS, get_rating_color
 from core.strength_analyzer import analyze_password
 
 
