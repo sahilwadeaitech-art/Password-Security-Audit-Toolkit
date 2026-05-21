@@ -1,103 +1,185 @@
 """
-Theme configuration for the toolkit UI.
-Premium dark graphite palette with muted blue/cyan accents.
-Modern 2024 design system inspired by cybersecurity dashboards.
+Design System — Password Security Audit Toolkit
+Premium dark graphite palette with layered depth, glow accents,
+and modern 2024 dashboard aesthetics.
+
+Inspired by: GitHub Dark, Linear, Vercel Dashboard, Warp Terminal
 
 Author: Sahil Wade
 """
 
-# Color palette — dark graphite with blue/cyan accents
+# ─────────────────────────────────────────────
+# COLOR PALETTE
+# Layered depth system: primary < secondary < tertiary < elevated
+# ─────────────────────────────────────────────
+
 COLORS = {
-    # Backgrounds (layered depth)
-    "bg_primary": "#0d1117",       # deepest layer
-    "bg_secondary": "#161b22",     # card backgrounds
-    "bg_tertiary": "#1c2128",      # elevated cards / hover states
-    "bg_hover": "#21262d",         # interactive hover
-    "bg_input": "#0d1117",         # input fields
-    "bg_sidebar": "#0d1117",       # sidebar background
-    "bg_card": "#161b22",          # standard card
-    "bg_card_elevated": "#1c2128", # elevated card (modals, dropdowns)
+    # Background layers (darkest → lightest)
+    "bg_primary": "#0a0e14",       # app canvas
+    "bg_secondary": "#12161f",     # panels, sidebar
+    "bg_tertiary": "#1a1f2b",      # cards
+    "bg_elevated": "#222836",      # modals, dropdowns, hover cards
+    "bg_hover": "#2a3042",         # interactive hover state
+    "bg_input": "#0e1219",         # input field background
+    "bg_sidebar": "#0c1018",       # sidebar (slightly distinct)
+    "bg_card": "#151a24",          # standard card surface
+    "bg_card_elevated": "#1c2230", # elevated card (focus state)
+    "bg_toast": "#1e2433",         # notification toast bg
 
-    # Accent colors
-    "accent": "#58a6ff",           # primary blue accent
-    "accent_hover": "#79c0ff",     # lighter blue on hover
-    "accent_muted": "#1f6feb",     # deeper blue for borders/subtle
-    "cyan": "#39d353",             # success / positive
-    "cyan_muted": "#2ea043",       # muted green
+    # Accent spectrum
+    "accent": "#4c9aff",           # primary blue
+    "accent_hover": "#6fb3ff",     # lighter blue on hover
+    "accent_muted": "#1a5cad",     # deep blue for borders/muted
+    "accent_glow": "#4c9aff22",    # soft glow (alpha)
+    "accent_gradient_start": "#4c9aff",
+    "accent_gradient_end": "#8b5cf6",
 
-    # Status colors
-    "success": "#3fb950",          # green
-    "warning": "#d29922",          # amber
-    "error": "#f85149",            # red
-    "critical": "#da3633",         # deep red for critical
-    "info": "#58a6ff",             # blue info
+    # Status indicators
+    "success": "#34d058",
+    "success_muted": "#22863a",
+    "success_bg": "#34d05815",
+    "warning": "#e3b341",
+    "warning_muted": "#b08800",
+    "warning_bg": "#e3b34115",
+    "error": "#f97583",
+    "error_muted": "#cb2431",
+    "error_bg": "#f9758315",
+    "critical": "#d73a49",
+    "info": "#4c9aff",
+    "info_bg": "#4c9aff15",
 
-    # Text
-    "text_primary": "#f0f6fc",     # high contrast white
-    "text_secondary": "#8b949e",   # muted grey
-    "text_muted": "#484f58",       # very subtle
-    "text_link": "#58a6ff",        # clickable text
+    # Text hierarchy
+    "text_primary": "#ecf0f6",     # headings, values
+    "text_secondary": "#8b97a8",   # body text, labels
+    "text_muted": "#4a5568",       # timestamps, hints
+    "text_link": "#4c9aff",        # clickable text
+    "text_inverse": "#0a0e14",     # text on bright backgrounds
 
-    # Borders and dividers
-    "border": "#21262d",           # subtle border
-    "border_muted": "#30363d",     # slightly visible
-    "divider": "#21262d",          # section dividers
+    # Borders & separators
+    "border": "#1e2533",           # subtle card borders
+    "border_muted": "#2a3345",     # slightly visible borders
+    "border_focus": "#4c9aff",     # focused input border
+    "divider": "#1a2030",          # section dividers
 
-    # Progress and charts
-    "progress_bg": "#21262d",      # progress track
-    "progress_fill": "#58a6ff",    # progress indicator
-    "chart_blue": "#58a6ff",
-    "chart_green": "#3fb950",
-    "chart_orange": "#d29922",
-    "chart_red": "#f85149",
-    "chart_purple": "#a371f7",
+    # Progress & charts
+    "progress_bg": "#1a2030",
+    "progress_fill": "#4c9aff",
+    "chart_blue": "#4c9aff",
+    "chart_cyan": "#22d3ee",
+    "chart_green": "#34d058",
+    "chart_amber": "#e3b341",
+    "chart_red": "#f97583",
+    "chart_purple": "#8b5cf6",
+    "chart_pink": "#ec4899",
 
-    # Special
-    "shadow": "#010409",           # shadow color
-    "overlay": "#161b2280",        # semi-transparent overlay
-    "badge_bg": "#1f6feb33",       # badge background (alpha)
+    # Effects
+    "shadow": "#00000040",
+    "shadow_strong": "#00000060",
+    "overlay": "#0a0e1480",
+    "glow_blue": "#4c9aff30",
+    "glow_purple": "#8b5cf630",
+    "glow_green": "#34d05830",
+    "badge_bg": "#4c9aff1a",
 }
 
-# Typography — modern, readable
+# ─────────────────────────────────────────────
+# TYPOGRAPHY
+# ─────────────────────────────────────────────
+
 FONTS = {
+    # Headings
     "heading": ("Segoe UI", 20, "bold"),
+    "heading_lg": ("Segoe UI", 24, "bold"),
     "subheading": ("Segoe UI", 14, "bold"),
+
+    # Body
     "body": ("Segoe UI", 12),
     "body_medium": ("Segoe UI", 12, "bold"),
     "small": ("Segoe UI", 10),
     "small_bold": ("Segoe UI", 10, "bold"),
     "tiny": ("Segoe UI", 9),
+
+    # Monospace
     "mono": ("Cascadia Code", 11),
     "mono_small": ("Cascadia Code", 10),
+    "mono_tiny": ("Cascadia Code", 9),
+
+    # Display / stats
     "stat_large": ("Segoe UI", 32, "bold"),
     "stat_medium": ("Segoe UI", 24, "bold"),
-    "score_display": ("Segoe UI", 44, "bold"),
+    "score_display": ("Segoe UI", 48, "bold"),
+    "score_unit": ("Segoe UI", 16),
+
+    # Navigation
     "nav_item": ("Segoe UI", 12),
     "nav_item_active": ("Segoe UI", 12, "bold"),
+    "nav_section": ("Segoe UI", 9, "bold"),
+
+    # Badges & labels
     "badge": ("Segoe UI", 9, "bold"),
+    "label": ("Segoe UI", 10, "bold"),
 }
 
-# UI dimensions
+# ─────────────────────────────────────────────
+# DIMENSIONS
+# ─────────────────────────────────────────────
+
 DIMENSIONS = {
-    "sidebar_width": 240,
+    # Layout
+    "sidebar_width": 248,
     "sidebar_collapsed": 64,
+    "content_max_width": 1200,
+    "header_height": 56,
+
+    # Cards
     "card_padding": 20,
-    "card_radius": 12,
+    "card_radius": 14,
     "card_radius_sm": 8,
+    "card_radius_xs": 6,
+    "card_border_width": 1,
+
+    # Buttons
     "button_height": 38,
+    "button_height_sm": 32,
     "button_radius": 8,
+    "button_radius_sm": 6,
+
+    # Inputs
     "input_height": 40,
     "input_radius": 8,
-    "nav_item_height": 42,
-    "badge_radius": 4,
+    "input_border_width": 1,
+
+    # Navigation
+    "nav_item_height": 40,
+    "nav_indicator_width": 3,
+    "nav_indicator_radius": 2,
+
+    # Progress
     "progress_height": 6,
+    "progress_height_lg": 8,
+    "progress_radius": 3,
+
+    # Badges
+    "badge_radius": 4,
+    "badge_height": 20,
+    "dot_size": 8,
+    "dot_radius": 4,
+
+    # Misc
     "divider_height": 1,
     "icon_size": 18,
+    "icon_size_lg": 22,
     "stat_card_min_width": 160,
+    "toast_width": 360,
+    "tooltip_radius": 6,
 }
 
-# Spacing system (multiples of 4)
+# ─────────────────────────────────────────────
+# SPACING (4px grid)
+# ─────────────────────────────────────────────
+
 SPACING = {
+    "xxs": 2,
     "xs": 4,
     "sm": 8,
     "md": 12,
@@ -105,55 +187,95 @@ SPACING = {
     "xl": 24,
     "xxl": 32,
     "section": 40,
+    "page": 48,
 }
 
-# Rating colors for password strength
+# ─────────────────────────────────────────────
+# ANIMATION TIMING (ms) — for after() delays
+# ─────────────────────────────────────────────
+
+TIMING = {
+    "instant": 0,
+    "fast": 100,
+    "normal": 200,
+    "slow": 400,
+    "skeleton_pulse": 1200,
+    "toast_duration": 4000,
+    "progress_poll": 150,
+}
+
+# ─────────────────────────────────────────────
+# RATING & RISK COLORS
+# ─────────────────────────────────────────────
+
 RATING_COLORS = {
-    "very strong": "#3fb950",
+    "very strong": "#34d058",
     "strong": "#56d364",
-    "moderate": "#d29922",
+    "moderate": "#e3b341",
     "fair": "#db6d28",
-    "weak": "#f85149",
+    "weak": "#f97583",
 }
 
-# Risk level colors
 RISK_COLORS = {
-    "critical": "#f85149",
+    "critical": "#f97583",
     "high": "#db6d28",
-    "moderate": "#d29922",
-    "low": "#3fb950",
-    "unknown": "#484f58",
+    "moderate": "#e3b341",
+    "low": "#34d058",
+    "unknown": "#4a5568",
 }
 
-# Status badge styles
+# ─────────────────────────────────────────────
+# STATUS BADGE STYLES
+# ─────────────────────────────────────────────
+
 STATUS_STYLES = {
-    "success": {"bg": "#2ea04333", "text": "#3fb950", "border": "#2ea04366"},
-    "warning": {"bg": "#d2992233", "text": "#d29922", "border": "#d2992266"},
-    "error": {"bg": "#f8514933", "text": "#f85149", "border": "#f8514966"},
-    "info": {"bg": "#58a6ff33", "text": "#58a6ff", "border": "#58a6ff66"},
-    "neutral": {"bg": "#21262d", "text": "#8b949e", "border": "#30363d"},
+    "success": {"bg": "#34d05820", "text": "#34d058", "border": "#34d05840"},
+    "warning": {"bg": "#e3b34120", "text": "#e3b341", "border": "#e3b34140"},
+    "error": {"bg": "#f9758320", "text": "#f97583", "border": "#f9758340"},
+    "info": {"bg": "#4c9aff20", "text": "#4c9aff", "border": "#4c9aff40"},
+    "neutral": {"bg": "#1e2533", "text": "#8b97a8", "border": "#2a3345"},
+    "running": {"bg": "#4c9aff20", "text": "#6fb3ff", "border": "#4c9aff40"},
+    "critical": {"bg": "#d73a4920", "text": "#f97583", "border": "#d73a4940"},
 }
 
-# Navigation icons (unicode for now, could swap to icon font later)
+# ─────────────────────────────────────────────
+# NAVIGATION ICONS (Unicode — portable)
+# TODO: swap to custom icon font in v1.1
+# ─────────────────────────────────────────────
+
 NAV_ICONS = {
-    "dashboard": "\u25a0",    # filled square
-    "password": "\u26bf",     # key-like
-    "hash": "#",              # hash symbol
-    "reports": "\u25a1",      # document-like
-    "settings": "\u2699",     # gear
+    "dashboard": "◉",
+    "password": "⚷",
+    "hash": "❋",
+    "reports": "◧",
+    "settings": "⚙",
 }
+
+# ─────────────────────────────────────────────
+# HELPER FUNCTIONS
+# ─────────────────────────────────────────────
 
 
 def get_rating_color(rating: str) -> str:
-    """Get color associated with a strength rating."""
+    """Get color for a password strength rating."""
     return RATING_COLORS.get(rating.lower(), COLORS["text_muted"])
 
 
 def get_risk_color(level: str) -> str:
-    """Get color associated with a risk level."""
+    """Get color for a risk level indicator."""
     return RISK_COLORS.get(level.lower(), COLORS["text_muted"])
 
 
 def get_status_style(status: str) -> dict:
-    """Get badge styling for a status type."""
+    """Get full badge styling dict for a status type."""
     return STATUS_STYLES.get(status, STATUS_STYLES["neutral"])
+
+
+def lerp_color(hex1: str, hex2: str, t: float) -> str:
+    """Linear interpolation between two hex colors. t=0→hex1, t=1→hex2."""
+    h1 = hex1.lstrip("#")
+    h2 = hex2.lstrip("#")
+    r = int(int(h1[0:2], 16) * (1 - t) + int(h2[0:2], 16) * t)
+    g = int(int(h1[2:4], 16) * (1 - t) + int(h2[2:4], 16) * t)
+    b = int(int(h1[4:6], 16) * (1 - t) + int(h2[4:6], 16) * t)
+    return f"#{r:02x}{g:02x}{b:02x}"
