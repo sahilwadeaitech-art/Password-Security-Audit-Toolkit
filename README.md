@@ -219,13 +219,17 @@ The dictionary audit module operates entirely offline against locally provided h
 
 This is a personal learning project, but feedback and suggestions are welcome. See [docs/CONTRIBUTING.md](docs/CONTRIBUTING.md) for guidelines.
 
+Please review our [Code of Conduct](CODE_OF_CONDUCT.md) before participating.
+
 ---
 
 ## Author
 
-**Sahil Wade** — building practical defensive security tools and learning modern software engineering.
+**Sahil Wade** — building practical defensive security tools while learning modern software engineering.
 
-Focused on authentication security, Python development, and clean UI/UX design.
+Interested in authentication security, Python desktop apps, and clean UI design.
+
+- GitHub: [@sahilwadeaitech-art](https://github.com/sahilwadeaitech-art)
 
 ---
 
