@@ -30,23 +30,23 @@ COLORS = {
     "accent": "#4c9aff",           # primary blue
     "accent_hover": "#6fb3ff",     # lighter blue on hover
     "accent_muted": "#1a5cad",     # deep blue for borders/muted
-    "accent_glow": "#4c9aff22",    # soft glow (alpha)
+    "accent_glow": "#122033",      # soft glow (blended, was alpha 0x22)
     "accent_gradient_start": "#4c9aff",
     "accent_gradient_end": "#8b5cf6",
 
     # Status indicators
     "success": "#34d058",
     "success_muted": "#22863a",
-    "success_bg": "#34d05815",
+    "success_bg": "#0d1d19",       # blended (was alpha 0x15)
     "warning": "#e3b341",
     "warning_muted": "#b08800",
-    "warning_bg": "#e3b34115",
+    "warning_bg": "#1b1b17",       # blended (was alpha 0x15)
     "error": "#f97583",
     "error_muted": "#cb2431",
-    "error_bg": "#f9758315",
+    "error_bg": "#1d161d",         # blended (was alpha 0x15)
     "critical": "#d73a49",
     "info": "#4c9aff",
-    "info_bg": "#4c9aff15",
+    "info_bg": "#0f1927",          # blended (was alpha 0x15)
 
     # Text hierarchy
     "text_primary": "#ecf0f6",     # headings, values
@@ -73,13 +73,13 @@ COLORS = {
     "chart_pink": "#ec4899",
 
     # Effects
-    "shadow": "#00000040",
-    "shadow_strong": "#00000060",
-    "overlay": "#0a0e1480",
-    "glow_blue": "#4c9aff30",
-    "glow_purple": "#8b5cf630",
-    "glow_green": "#34d05830",
-    "badge_bg": "#4c9aff1a",
+    "shadow": "#070a0e",           # blended (was alpha 0x40)
+    "shadow_strong": "#06080c",    # blended (was alpha 0x60)
+    "overlay": "#0a0e14",          # blended (was alpha 0x80)
+    "glow_blue": "#162840",        # blended (was alpha 0x30)
+    "glow_purple": "#221c3e",      # blended (was alpha 0x30)
+    "glow_green": "#113220",       # blended (was alpha 0x30)
+    "badge_bg": "#101c2b",         # blended (was alpha 0x1a)
 }
 
 # ─────────────────────────────────────────────
@@ -229,13 +229,13 @@ RISK_COLORS = {
 # ─────────────────────────────────────────────
 
 STATUS_STYLES = {
-    "success": {"bg": "#34d05820", "text": "#34d058", "border": "#34d05840"},
-    "warning": {"bg": "#e3b34120", "text": "#e3b341", "border": "#e3b34140"},
-    "error": {"bg": "#f9758320", "text": "#f97583", "border": "#f9758340"},
-    "info": {"bg": "#4c9aff20", "text": "#4c9aff", "border": "#4c9aff40"},
+    "success": {"bg": "#0f261c", "text": "#34d058", "border": "#143e25"},
+    "warning": {"bg": "#252219", "text": "#e3b341", "border": "#40371f"},
+    "error": {"bg": "#271a21", "text": "#f97583", "border": "#45272f"},
+    "info": {"bg": "#121f31", "text": "#4c9aff", "border": "#1a314e"},
     "neutral": {"bg": "#1e2533", "text": "#8b97a8", "border": "#2a3345"},
-    "running": {"bg": "#4c9aff20", "text": "#6fb3ff", "border": "#4c9aff40"},
-    "critical": {"bg": "#d73a4920", "text": "#f97583", "border": "#d73a4940"},
+    "running": {"bg": "#121f31", "text": "#6fb3ff", "border": "#1a314e"},
+    "critical": {"bg": "#23131a", "text": "#f97583", "border": "#3d1921"},
 }
 
 # ─────────────────────────────────────────────

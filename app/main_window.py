@@ -243,7 +243,7 @@ class MainWindow(ctk.CTk):
         brand.pack(fill="x", padx=SPACING["lg"], pady=(SPACING["xl"], SPACING["xxl"]))
 
         icon_bg = ctk.CTkFrame(
-            brand, fg_color=COLORS["accent"] + "20",
+            brand, fg_color=COLORS["accent_glow"],
             width=36, height=36, corner_radius=10,
         )
         icon_bg.pack(side="left")
